@@ -18,3 +18,5 @@ def scale_up(): pass  # Scalability improvements
 def sign_transaction(tx): return tx  # Signature placeholder
 
 # Improved gas estimation
+
+def handle_error(e): print(e)  # Error handler
